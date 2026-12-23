@@ -329,3 +329,6 @@ body, .nav, .card, .ticker, .trio, .section-alt, .id-card, .screen { transition:
 .hero { padding-top: clamp(6rem, 11vw, 9.5rem); }
 .hero-word { font-size: clamp(5rem, 15vw, 14.5rem); top: 1.2rem; opacity: .55; letter-spacing: .02em; }
 [data-theme="dark"] .hero-word { opacity: .7; }
+
+/* Bouton de mode : icône seule */
+.theme-btn { width: 42px; height: 42px; padding: 0; justify-content: center; border-radius: 50%; }

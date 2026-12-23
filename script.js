@@ -8,7 +8,7 @@ function applyTheme(theme) {
   root.dataset.theme = theme;
   if (themeBtn) {
     const dark = theme === "dark";
-    themeBtn.querySelector(".theme-label").textContent = dark ? "Mode clair" : "Mode sombre";
+    themeBtn.title = dark ? "Passer en mode clair" : "Passer en mode sombre";
     themeBtn.setAttribute("aria-label", dark ? "Passer en mode clair" : "Passer en mode sombre");
   }
 }
